@@ -28,6 +28,40 @@ Minor visual tweaks do not need a heavy log entry unless they affect user experi
 
 ---
 
+### 2026-09-01 - Week 35 Published
+
+**Summary**
+Published Week 35, "Your Energy. Delivered.", as the latest Finding Critical Path edition.
+
+**Reason for Change**
+The Week 35 markdown source and cover graphic were already present in the repository and needed to be integrated into the static publication flow. Weeks 33 and 34 were not published, so Week 35 intentionally follows Week 32 directly in homepage, archive, About sidebar, and edition navigation chronology.
+
+**What Changed**
+- Added the Week 35 article page at `archive/2026/week-35/index.html`
+- Featured Week 35 as the homepage latest edition using the structured opening copy from `content/2026/week-35.md`
+- Moved Week 32 into the homepage `Past Editions` strip and kept prior editions in reverse chronological order
+- Added Week 35 as the first entry in the main archive, directly before Week 32
+- Updated the About page recent-editions sidebar so Week 35 appears above Week 32 and Week 31 while preserving the three-edition display
+- Updated adjacent edition navigation so Week 32 links forward to Week 35 and Week 35 links back to Week 32
+- Did not create placeholder pages, archive entries, or navigation links for Weeks 33 or 34
+
+**Files or Areas Affected**
+- `about/index.html`
+- `archive/2026/week-32/index.html`
+- `archive/2026/week-35/index.html`
+- `archive/index.html`
+- `index.html`
+- `docs/development-log.md`
+
+**Validation Performed or Recommended**
+- Confirmed Week 35 markdown source and `w35cover.png` asset locations before publishing
+- Confirmed the Week 35 cover image opens as a 1280x720 PNG
+- Confirmed homepage, archive, About sidebar, and adjacent edition navigation now reflect Week 35 as the newest published edition
+- Confirmed Weeks 33 and 34 remain intentionally unpublished with no placeholder pages, archive entries, or edition navigation links
+- Confirmed Week 35 uses the established process note, About link, Archive link, Previous edition link, Copy link, LinkedIn, Email, footer, and analytics conventions
+- Ran local static href/src validation across the touched pages
+- Verified homepage, archive, About, Week 32, and Week 35 with local browser checks at mobile and desktop widths, confirming no horizontal overflow and successful image rendering
+
 ### 2026-08-11 - Week 32 Published
 
 **Summary**
