@@ -28,6 +28,10 @@ Minor visual tweaks do not need a heavy log entry unless they affect user experi
 
 ---
 
+### 2026-12-17 - Week 51 Process Note
+
+At the author's request, replaced the independent authorship note in content/2026/week-51.md and archive/2026/week-51/index.html with the standard process note. Verified both versions match Weeks 32 and 35 exactly and all other article content remains unchanged. Earlier verification records reflect the original note.
+
 ### 2026-12-17 - Week 51 Website Publication Prepared Locally
 
 **Summary**

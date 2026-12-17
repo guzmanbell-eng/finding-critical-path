@@ -101,4 +101,4 @@ Tomorrow morning the puzzles will be new and the feed will be full again. Most o
 
 - POWER magazine, "AMPERA Produces First 3D-Printed Nuclear Reactor Module," July 2, 2026. <https://www.powermag.com/ampera-produces-first-3d-printed-nuclear-reactor-module/>
 
-*Process note: This article was independently authored. Learn more about Finding Critical Path at [About — FindingCriticalPath.com](https://findingcriticalpath.com/about/index.html).*
+*Process note: This brief is created using an AI-assisted workflow and reviewed before publication. Learn more about Finding Critical Path and how each edition is built at [About — FindingCriticalPath.com](https://findingcriticalpath.com/about/index.html).*
