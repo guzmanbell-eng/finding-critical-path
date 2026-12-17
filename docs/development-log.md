@@ -28,6 +28,51 @@ Minor visual tweaks do not need a heavy log entry unless they affect user experi
 
 ---
 
+### 2026-12-17 - Week 51 Website Publication Prepared Locally
+
+**Summary**
+Integrated the independently authored retrospective "Under the Radar: Three Nuclear Stories Shaping the Future" into the static site for December 17. Week 51 follows Week 35 directly. Weeks 36 through 50 remain unpublished. No deployment was performed.
+
+**What Changed**
+- Built `archive/2026/week-51/index.html` from the prepared Markdown and unchanged cover. Preserved the grouped Sources list, inline links, and independent authorship note. Page-local link styling keeps original capitalization and wraps long URLs.
+- Included the publication date, edition identifier, canonical URL, social metadata, and existing analytics and share controls.
+- Updated the feature and past editions in index.html, prepended the edition in archive/index.html, and refreshed the three sidebar entries in about/index.html. Used the first three paragraphs on Home and the third paragraph on Archive and About. Estimated 11 minutes at approximately 200 words per minute.
+- Added only the forward link in archive/2026/week-35/index.html. Week 51 links back to Week 35 and has no next edition.
+
+**Editorial Integrity**
+- Recorded the original draft SHA-256 before and after processing as 1e7df2d14daa227816b3359c80ba4aab801ad1579424977ab50b70f92607bb4d.
+- Reviewed a full raw diff and reconstructed the prepared file from the original using only front matter, a separate edition date, blank lines, four URL wrappers, and the process note. No editorial corrections were needed.
+- Compared original to prepared Markdown, prepared Markdown to Chrome DOM, and original Markdown to Chrome DOM. All three passed with identical sequences of 2,203 whitespace-delimited visible words and 12,782 normalized characters. All seven headings, 30 paragraphs, three source labels, four references, and eight link occurrences matched.
+- Both 2048 x 1152 PNG files matched byte for byte. SHA-256 was 0b231bf4d2af8e49dcb231911d41da65e7179b5b8c746b947af52cb2b9ad88e6.
+
+**Validation and Limitations**
+- Checked 184 local references, all 29 archive entries, adjacent navigation, metadata, analytics markup, and unchanged prior content against Git.
+- Tested all five pages locally in headless Chrome at 360, 390, 430, and 1280 pixels. Images loaded with contain sizing and no page overflow. Clipboard and LinkedIn and email URL checks passed on both articles.
+- Temporary scripts, full.diff, DOM extraction, and viewport results are in %TEMP%/fcp-w51-audit on the preparation machine. External delivery, live analytics, social previews, and source availability were not tested.
+
+### 2026-12-17 - Week 51 Manual Intake
+
+**Summary**
+Prepared the independently authored retrospective "Under the Radar: Three Nuclear Stories Shaping the Future" for manual publication. The edition remains unpublished.
+
+**Reason for Change**
+The author supplied the draft and cover directly. Week 51 follows Week 35, "Your Energy. Delivered.", after an intentional gap covering Weeks 36 through 50.
+
+**What Changed**
+- Used the standard edition fields for December 13 through 19 and added a description and a separate intended publication date (`publication_date`) of December 17, 2026.
+- Preserved the author's opening, section headings, inline links, and grouped Sources list. Made the source URLs Markdown autolinks.
+- Kept the About link with an independent authorship note. Omitted the weekly workflow statement, review counts, and next-week promise.
+- Copied the original cover unchanged and supplied descriptive alt text.
+
+**Files or Areas Affected**
+- `content/2026/week-51.md`
+- `assets/2026/week-51/w51cover.png`
+- `docs/development-log.md`
+
+**Validation and Publication Handoff**
+- Verified the draft wording and all four source URLs against the supplied Markdown. Confirmed the graphic reference resolves to a byte-identical 2048 x 1152 PNG (16:9).
+- Confirmed Week 35 remains first on Home, Archive, and the About recent-editions list. Use Week 35 as the previous edition when publishing Week 51. No public pages, navigation, or placeholders changed.
+
 ### 2026-09-01 - Week 35 Published
 
 **Summary**
